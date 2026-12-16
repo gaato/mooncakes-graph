@@ -119,7 +119,7 @@ pub fn Graph::metrics(
       if !excluded(d) {
         direct[t] += 1
         if self.owners[d] != self.owners[t] {
-          seen_owners.add(self.owners[d])
+          seen_owners.insert(self.owners[d])
         }
       }
     }

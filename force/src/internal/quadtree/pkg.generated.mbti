@@ -20,9 +20,7 @@ pub struct Quad {
   // private fields
 }
 
-pub struct Tree {
-  // private fields
-}
+type Tree
 pub fn Tree::find(Self, Double, Double, radius? : Double) -> Int32?
 pub fn Tree::next(Self, Int32) -> Int32
 pub fn Tree::rebuild(Self, Array[Double], Array[Double], weights? : Array[Double]) -> Unit

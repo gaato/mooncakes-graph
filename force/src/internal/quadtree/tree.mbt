@@ -18,12 +18,12 @@ pub struct Quad {
 ///|
 /// Reusable flat quadtree. Coordinate arrays are borrowed until rebuild;
 /// do not mutate them during visit/find. Quad views expire on rebuild.
-pub struct Tree {
-  priv quads : Array[Quad]
-  priv mut used : Int32
-  priv mut xs : Array[Double]
-  priv mut ys : Array[Double]
-  priv nexts : Array[Int32]
+struct Tree {
+  quads : Array[Quad]
+  mut used : Int32
+  mut xs : Array[Double]
+  mut ys : Array[Double]
+  nexts : Array[Int32]
 }
 
 ///|
